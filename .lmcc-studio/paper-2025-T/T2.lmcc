@@ -1,0 +1,25 @@
+LMCC/1
+{
+  "type": "files",
+  "id": "lmcc-2025-t2",
+  "title": "T2 小小古诗词助手（检索作答）",
+  "statement": "T2/README.md",
+  "files": [
+    {
+      "path": "T2/submission.py",
+      "archivePath": "submission.py"
+    }
+  ],
+  "inputs": [
+    {
+      "kind": "file",
+      "file": "submission.py",
+      "label": "提交代码"
+    }
+  ],
+  "evaluationCode": "T2/evaluate.py",
+  "localTest": {
+    "script": "T2/evaluate.py"
+  },
+  "remoteDebug": false
+}

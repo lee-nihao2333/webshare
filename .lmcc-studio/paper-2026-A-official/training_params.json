@@ -1,0 +1,7 @@
+{
+  "epochs": 3,
+  "learningRate": 0.0001,
+  "loraRank": 16,
+  "batchSize": 4,
+  "gradAccum": 1
+}

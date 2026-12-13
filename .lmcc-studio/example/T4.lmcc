@@ -1,0 +1,9 @@
+LMCC/1
+{
+  "type": "agent",
+  "id": "paper-t4",
+  "title": "智能体：知识库助手",
+  "statement": "T4-statement.md",
+  "files": [],
+  "remoteDebug": false
+}

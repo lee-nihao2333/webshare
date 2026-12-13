@@ -1,0 +1,22 @@
+LMCC/1
+{
+  "type": "training",
+  "id": "paper-t3",
+  "title": "训练数据清洗",
+  "statement": "T3-statement.md",
+  "files": [
+    {
+      "path": "dataset.jsonl",
+      "archivePath": "dataset.jsonl"
+    },
+    {
+      "path": "training_params.json",
+      "archivePath": "training_params.json"
+    }
+  ],
+  "evaluationCode": "evaluate.py",
+  "localTest": {
+    "script": "evaluate.py"
+  },
+  "remoteDebug": false
+}

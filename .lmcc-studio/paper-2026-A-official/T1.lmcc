@@ -1,0 +1,24 @@
+LMCC/1
+{
+  "type": "prompt",
+  "id": "lmcc-2026-a1",
+  "title": "T1 多文件操作计划",
+  "statement": "T1-statement.md",
+  "files": [
+    {
+      "path": "T1-answer.txt",
+      "archivePath": "system_prompt.txt",
+      "minLength": 1,
+      "maxLength": 2000
+    }
+  ],
+  "promptLimit": {
+    "tokenizer": "glm4-bd8234fe",
+    "maxTokens": 300
+  },
+  "remoteDebug": false,
+  "evaluationCode": "T1-model-test.py",
+  "localTest": {
+    "script": "T1-model-test.py"
+  }
+}

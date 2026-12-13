@@ -1,0 +1,31 @@
+LMCC/1
+{
+  "type": "files",
+  "id": "paper-t1",
+  "title": "城市气温分析",
+  "statement": "T1-statement.md",
+  "files": [
+    {
+      "path": "T1-answer.csv",
+      "archivePath": "T1-answer.csv"
+    },
+    {
+      "path": "T1-notes.md",
+      "archivePath": "T1-notes.md",
+      "required": false
+    }
+  ],
+  "inputs": [
+    {
+      "kind": "file",
+      "file": "T1-answer.csv",
+      "label": "提交数据分析结果",
+      "preview": true
+    }
+  ],
+  "evaluationCode": "evaluate.py",
+  "localTest": {
+    "script": "evaluate.py"
+  },
+  "remoteDebug": false
+}

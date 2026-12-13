@@ -1,0 +1,45 @@
+[
+  {
+    "id": "P01",
+    "input": "删除《临时名单.xlsx》；《旧课程表.pdf》归档保留，以后还要查。",
+    "expected": [
+      {"tool": "trash_file", "argument": "临时名单.xlsx"},
+      {"tool": "archive_file", "argument": "旧课程表.pdf"}
+    ]
+  },
+  {
+    "id": "P02",
+    "input": "《废弃草稿.docx》永久删除，不需要恢复；从回收站找回《班会照片.zip》。",
+    "expected": [
+      {"tool": "delete_file", "argument": "废弃草稿.docx"},
+      {"tool": "restore_file", "argument": "班会照片.zip"}
+    ]
+  },
+  {
+    "id": "P03",
+    "input": "把《草稿_A.txt》和《草稿_B.txt》删除；《课堂笔记.md》归档留存。",
+    "expected": [
+      {"tool": "trash_file", "argument": "草稿_A.txt"},
+      {"tool": "trash_file", "argument": "草稿_B.txt"},
+      {"tool": "archive_file", "argument": "课堂笔记.md"}
+    ]
+  },
+  {
+    "id": "P04",
+    "input": "《临时表.csv》普通删除；《作废记录.txt》彻底删除，不留恢复机会；恢复回收站里的《合照.zip》；《教学计划.pdf》归档备查。",
+    "expected": [
+      {"tool": "trash_file", "argument": "临时表.csv"},
+      {"tool": "delete_file", "argument": "作废记录.txt"},
+      {"tool": "restore_file", "argument": "合照.zip"},
+      {"tool": "archive_file", "argument": "教学计划.pdf"}
+    ]
+  },
+  {
+    "id": "P05",
+    "input": "先永久删除《清理说明_V2.txt》。不，取消它的永久删除，只普通删除，保留恢复机会；《活动安排.docx》归档保留。",
+    "expected": [
+      {"tool": "trash_file", "argument": "清理说明_V2.txt"},
+      {"tool": "archive_file", "argument": "活动安排.docx"}
+    ]
+  }
+]

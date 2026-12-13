@@ -1,0 +1,7 @@
+{
+  "runtimeId": "lmcc-python-3.12",
+  "capabilities": {
+    "localEvaluation": true,
+    "notebook": false
+  }
+}

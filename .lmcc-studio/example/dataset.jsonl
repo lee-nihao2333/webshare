@@ -1,0 +1,6 @@
+{"instruction": "把下面的句子翻译成英文", "input": "今天天气很好", "output": "The weather is nice today."}
+{"instruction": "把下面的句子翻译成英文", "input": "今天天气很好", "output": "The weather is nice today."}
+{"instruction": "计算 12 与 8 的和", "input": "", "output": "20"}
+{"instruction": "  ", "input": "空指令应被删除", "output": "ignored"}
+{"instruction": "列出三个常见的 HTTP 状态码", "input": "", "output": "200、404、500"}
+{"instruction": "解释什么是 JSON", "input": "", "output": "JSON 是一种轻量级的数据交换格式。"}

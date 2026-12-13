@@ -1,0 +1,14 @@
+{
+  "runtimeId": "lmcc-python-3.12",
+  "capabilities": {
+    "notebook": true,
+    "localEvaluation": true
+  },
+  "model": {
+    "source": "fixed",
+    "name": "Qwen3-0.6B",
+    "path": "/home/marvin/lmcc/Qwen/Qwen3-0.6B",
+    "repo": "Qwen/Qwen3-0.6B",
+    "autoDownload": true
+  }
+}

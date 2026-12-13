@@ -1,0 +1,20 @@
+LMCC/1
+{
+  "type": "prompt",
+  "id": "paper-t2",
+  "title": "提示词：SQL 解释器",
+  "statement": "T2-statement.md",
+  "files": [
+    {
+      "path": "system_prompt.txt",
+      "archivePath": "system_prompt.txt",
+      "minLength": 30,
+      "maxLength": 4000
+    }
+  ],
+  "promptLimit": {
+    "tokenizer": "glm4-bd8234fe",
+    "maxTokens": 1024
+  },
+  "remoteDebug": false
+}

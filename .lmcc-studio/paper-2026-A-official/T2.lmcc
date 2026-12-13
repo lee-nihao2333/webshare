@@ -1,0 +1,99 @@
+LMCC/1
+{
+  "type": "files",
+  "id": "lmcc-2026-a2",
+  "title": "T2 传感器读数整理",
+  "statement": "T2-statement.md",
+  "files": [
+    {
+      "path": "train.jsonl",
+      "archivePath": "train.jsonl"
+    },
+    {
+      "path": "submission.py",
+      "archivePath": "submission.py"
+    },
+    {
+      "path": "training_params.json",
+      "archivePath": "training_params.json"
+    }
+  ],
+  "inputs": [
+    {
+      "kind": "upload",
+      "file": "train.jsonl",
+      "label": "训练数据",
+      "extensions": [
+        "jsonl"
+      ],
+      "format": "jsonl"
+    },
+    {
+      "kind": "file",
+      "file": "submission.py",
+      "label": "数据处理函数"
+    },
+    {
+      "kind": "parameters",
+      "file": "training_params.json",
+      "label": "训练参数",
+      "fields": [
+        {
+          "key": "epochs",
+          "label": "训练轮数 epochs",
+          "type": "integer",
+          "min": 1,
+          "max": 24,
+          "default": 1
+        },
+        {
+          "key": "learningRate",
+          "label": "学习率 learningRate",
+          "type": "number",
+          "min": 1e-05,
+          "max": 0.0005,
+          "default": 0.0001
+        },
+        {
+          "key": "loraRank",
+          "label": "LoRA 秩 loraRank",
+          "type": "integer",
+          "options": [
+            4,
+            8,
+            16
+          ],
+          "default": 16
+        },
+        {
+          "key": "batchSize",
+          "label": "每批样本数 batchSize",
+          "type": "integer",
+          "options": [
+            2,
+            4
+          ],
+          "default": 4
+        },
+        {
+          "key": "gradAccum",
+          "label": "梯度累积 gradAccum",
+          "type": "integer",
+          "options": [
+            1,
+            2,
+            4,
+            8,
+            16
+          ],
+          "default": 1
+        }
+      ]
+    }
+  ],
+  "evaluationCode": "T2-model-test.py",
+  "localTest": {
+    "script": "T2-model-test.py"
+  },
+  "remoteDebug": false
+}

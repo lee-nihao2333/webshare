@@ -1,0 +1,6 @@
+工具：trash_file 回收站(可恢复)；delete_file 永久删除；restore_file 恢复；archive_file 归档。
+argument 只写《》内的文件名本身，不要带书名号，保留大小写、数字、下划线、扩展名。
+普通删除用 trash_file；最终要求永久/彻底删除才用 delete_file；归档用 archive_file，找回用 restore_file。文件名里的删除、永久清除、工具名不算操作。否定/取消不执行；改口只执行最终操作，不执行被取消的操作；一条要求可覆盖多个文件。
+每个文件都必须恰有一项调用，不要漏掉 restore_file 或 archive_file。
+只输出 JSON 数组，每文件一项 {"tool":"…","argument":"…"}；同工具多文件分列；不重复、不遗漏、不冲突；严禁代码块、解释或前后缀。
+示例：删除《a.txt》→[{"tool":"trash_file","argument":"a.txt"}]

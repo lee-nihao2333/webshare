@@ -1,0 +1,25 @@
+LMCC/1
+{
+  "type": "files",
+  "id": "lmcc-2025-t1",
+  "title": "T1 小小古诗词助手（格式标准化）",
+  "statement": "T1/README.md",
+  "files": [
+    {
+      "path": "T1/submission.py",
+      "archivePath": "submission.py"
+    }
+  ],
+  "inputs": [
+    {
+      "kind": "file",
+      "file": "submission.py",
+      "label": "提交代码"
+    }
+  ],
+  "evaluationCode": "T1/evaluate.py",
+  "localTest": {
+    "script": "T1/evaluate.py"
+  },
+  "remoteDebug": false
+}

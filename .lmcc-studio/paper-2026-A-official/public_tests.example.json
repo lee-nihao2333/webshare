@@ -1,0 +1,9 @@
+{
+  "note": "官方 PDF 只说模型公开测试在 public_tests.json，未列出具体数值；以下是按固定规则构造的练习示例（有意与起步 train.jsonl 不重合，避免触发平台重合拒绝），不是官方 P01-P04。",
+  "tests": [
+    {"id": "X01", "input": "{\"readings\":[3,-2,3,2]}", "output": "[3,2]"},
+    {"id": "X02", "input": "{\"readings\":[0,-1,0]}", "output": "[0]"},
+    {"id": "X03", "input": "{\"readings\":[-2,-1,2]}", "output": "[2]"},
+    {"id": "X04", "input": "{\"readings\":[1,2,-2,1]}", "output": "[1,2,1]"}
+  ]
+}

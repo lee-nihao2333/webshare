@@ -1,0 +1,9 @@
+LMCC/1
+{
+  "type": "agent",
+  "id": "lmcc-2026-a3",
+  "title": "T3 Rich 按需导入",
+  "statement": "T3-statement.md",
+  "files": [],
+  "evaluationCode": "T3-local-test.py"
+}
